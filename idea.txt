@@ -1,0 +1,18 @@
+========================
+ Local CRM System
+========================
+1. Add Contact
+2. Read Contacts
+3. Find & Export Contact
+4. Quit
+
+
+Features Breakdown → Code Responsibilities
+
+Option 1: Add Contact
+
+✔ Ask user for each field
+✔ Validate basic inputs (empty values, dates)
+✔ Append data to CSV
+✔ Auto-create CSV if it doesn’t exist
+

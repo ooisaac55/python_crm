@@ -1,0 +1,17 @@
+CRM/
+  app/
+    __init__.py
+    main.py
+    cli.py
+    storage/
+      __init__.py
+      csv_repo.py
+      paths.py
+    services/
+      __init__.py
+      contact_service.py
+      export_service.py
+    models/
+      __init__.py
+      contact.py
+      phone.py
