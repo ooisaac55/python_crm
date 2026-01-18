@@ -1,6 +1,6 @@
 # Local CRM / Contact Management System (Python)
 
-**Author:** <Isaac Oyeniran>  
+**Author:** Isaac Oyeniran
 **Target Role:** Junior Python / Backend Developer  
 **Project Type:** Portfolio / Learning Project  
 **Storage:** Local CSV (File-based, no database)
